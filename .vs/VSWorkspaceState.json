@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\pages",
+    "\\src\\app\\pages\\about",
+    "\\src\\app\\pages\\contact",
+    "\\src\\app\\pages\\home",
+    "\\src\\app\\pages\\plans",
+    "\\src\\app\\pages\\solutions"
+  ],
+  "SelectedNode": "\\src\\app\\pages\\home\\home.component.css",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,25 @@
+/* --- NAVBAR STYLING --- */
+.navbar {
+  display: flex;
+  gap: 25px;
+  background: #ffffff;
+  padding: 15px 40px;
+  border-bottom: 1px solid #e0e0e0;
+  font-family: Arial, sans-serif;
+}
+
+  .navbar a {
+    text-decoration: none;
+    color: #0054c6;
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+
+    .navbar a:hover {
+      color: #007aff;
+    }
+
+/* Page container */
+:host {
+  display: block;
+}

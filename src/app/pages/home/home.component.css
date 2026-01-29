@@ -1,0 +1,23 @@
+.intro {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+  .tabs a {
+    margin: 0 15px;
+    padding: 10px 18px;
+    background: #1976d2;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+
+    .tabs a:hover {
+      background: #0d47a1;
+    }
